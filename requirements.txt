@@ -1,0 +1,6 @@
+langchain-groq
+python-dotenv
+chromadb
+langchain_community
+langchain_core
+beautifulsoup4
