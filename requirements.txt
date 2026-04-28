@@ -4,3 +4,5 @@ chromadb
 langchain_community
 langchain_core
 beautifulsoup4
+pandas
+streamlit
